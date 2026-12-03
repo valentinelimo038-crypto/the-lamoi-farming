@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAMOI | Smart Farming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="lamoi-logo.png" alt="LAMOI Buffalo Logo">
+            <div>
+                <h1>LAMOI</h1>
+                <small>SMART FARMING. SMARTER FUTURE.</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#farm">Farm Dashboard</a>
+            <a href="#maize">Maize</a>
+            <a href="#dairy">Dairy</a>
+            <a href="#finance">Finance</a>
+            <a href="#market">Market</a>
+            <a href="#weather">Weather</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">WELCOME TO SMART AGRICULTURE</p>
+                <h2>Grow Smarter.<br>Farm Better.</h2>
+                <p>
+                    Manage your farm, monitor expenses, improve productivity
+                    and make smarter agricultural decisions with LAMOI.
+                </p>
+                <a href="#farm" class="hero-btn">Explore Your Farm</a>
+            </div>
+        </section>
+
+        <section class="section" id="farm">
+            <h2>Farm Dashboard</h2>
+            <p class="intro">An overview of your farm activities.</p>
+
+            <div class="dashboard">
+                <div class="stat-card">
+                    <span>🌽</span>
+                    <h3>Maize Farming</h3>
+                    <p>Crop management</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🐄</span>
+                    <h3>Dairy Farming</h3>
+                    <p>Milk production</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>💰</span>
+                    <h3>Farm Expenses</h3>
+                    <p>Financial tracking</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>📈</span>
+                    <h3>Market Trends</h3>
+                    <p>Price monitoring</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section maize-section" id="maize">
+            <h2>Maize Management</h2>
+            <p class="intro">Plan, monitor and improve your maize production.</p>
+
+            <div class="feature-card">
+                <div>
+                    <h3>🌽 Your Main Crop: Maize</h3>
+                    <p>Keep track of planting, crop growth and harvesting.</p>
+                    <ul>
+                        <li>Planting calendar</li>
+                        <li>Fertilizer and farm input records</li>
+                        <li>Crop growth monitoring</li>
+                        <li>Harvest planning</li>
+                        <li>Maize market prices</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="dairy">
+            <h2>Dairy Management</h2>
+            <p class="intro">Manage your cows and monitor milk production.</p>
+
+            <div class="dashboard">
+                <div class="stat-card">
+                    <span>🐄</span>
+                    <h3>Cow Records</h3>
+                    <p>Keep animal information.</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🥛</span>
+                    <h3>Milk Production</h3>
+                    <p>Record daily milk output.</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🌿</span>
+                    <h3>Animal Feeding</h3>
+                    <p>Monitor feed expenses.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section finance-section" id="finance">
+            <h2>Farm Finance</h2>
+            <p class="intro">Understand where your farm money goes.</p>
+
+            <div class="finance-grid">
+                <div class="feature-card">
+                    <h3>💸 Expense Management</h3>
+                    <p>Record spending on seeds, fertilizer, animal feeds,
+                        labour and other farm activities.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🏦 Savings and Investments</h3>
+                    <p>Plan your farm savings and future investments.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>📊 Farm Profit</h3>
+                    <p>Compare farm income and expenses to understand performance.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="market">
+            <h2>Agricultural Market</h2>
+            <p class="intro">
+                Monitor agricultural prices and market opportunities.
+            </p>
+
+            <div class="feature-card">
+                <h3>Market Price Monitoring</h3>
+                <p>
+                    Compare maize and milk prices across markets.
+                    Add verified market information to help plan sales.
+                </p>
+                <p class="notice">
+                    Note: Live prices and forecasts are not connected yet.
+                    Displayed information must be verified before making decisions.
+                </p>
+            </div>
+<section class="section" id="weather">
+    <div class="intro">
+        <h2>Farm Weather Forecast</h2>
+        <p>Get weather updates for your farm location.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Enter Your Farm Location</h3>
+
+        <input type="text" id="farm-location" placeholder="Example: Eldoret, Kenya">
+
+        <button onclick="getFarmWeather()">
+            Check Weather
+        </button>
+
+        <h3 id="weather-location">Your Farm Weather</h3>
+        <h2 id="temperature">-- °C</h2>
+        <p id="conditions">Enter your location to begin.</p>
+        <p id="rain">Rainfall: --</p>
+        <p id="humidity">Humidity: --</p>
+        <p id="wind">Wind: --</p>
+
+        <h3>7-Day Forecast</h3>
+        <div id="forecast">Your forecast will appear here.</div>
+    </div>
+
+    <p class="notice">
+        Weather forecasts can change. Always check local conditions before important farming activities.
+    </p>
+
+    <p>
+        Weather data by
+        <a href="https://open-meteo.com/">Open-Meteo</a>
+    </p>
+</section>
+<div class="feature-card">
+    <h3>Farm Expense Tracker</h3>
+
+    <input type="text" id="expense-name" placeholder="Expense name (e.g. Fertilizer)">
+
+    <input type="number" id="expense-amount" placeholder="Amount in KSh">
+
+    <button onclick="addExpense()">Add Expense</button>
+
+    <h3>Recorded Expenses</h3>
+    <div id="expense-list"></div>
+
+    <h3>Total Expenses: KSh <span id="total-expenses">0</span></h3>
+</div>
+<div class="feature-card">
+    <h3>Farm Income Tracker</h3>
+
+    <input type="text" id="income-name" placeholder="Income source (e.g. Maize sales)">
+
+    <input type="number" id="income-amount" placeholder="Amount in KSh">
+
+    <button onclick="addIncome()">Add Income</button>
+
+    <h3>Recorded Income</h3>
+    <div id="income-list"></div>
+
+    <h3>Total Income: KSh <span id="total-income">0</span></h3>
+
+    <h3>Farm Profit / Loss</h3>
+    <h2 id="farm-profit">KSh 0</h2>
+</div>
+<div class="feature-card">
+    <h3>Maize Farm Management</h3>
+
+    <label>Farm or Field Name</label>
+    <input type="text" id="field-name" placeholder="Example: Main Farm">
+
+    <label>Planting Date</label>
+    <input type="date" id="planting-date">
+
+    <label>Expected Harvest Date</label>
+    <input type="date" id="harvest-date">
+
+    <label>Maize Variety</label>
+    <input type="text" id="maize-variety" placeholder="Example: H6213">
+
+    <label>Farm Size (Acres)</label>
+    <input type="number" id="farm-size" placeholder="Enter acres">
+
+    <button onclick="addMaizeRecord()">Save Maize Record</button>
+
+    <h3>Saved Maize Records</h3>
+    <div id="maize-records"></div>
+</div>
+<div class="feature-card">
+    <h3>Register a Dairy Cow</h3>
+
+    <label>Cow Name</label>
+    <input type="text" id="cow-name" placeholder="Example: Bella">
+
+    <label>Identification Number</label>
+    <input type="text" id="cow-id" placeholder="Example: COW001">
+
+    <label>Breed</label>
+    <select id="cow-breed">
+        <option value="">Select breed</option>
+        <option>Friesian</option>
+        <option>Ayrshire</option>
+        <option>Jersey</option>
+        <option>Guernsey</option>
+        <option>Crossbreed</option>
+        <option>Other</option>
+    </select>
+
+    <label>Age (Years)</label>
+    <input type="number" id="cow-age" min="0" placeholder="Enter age">
+
+    <button onclick="addCow()">Register Cow</button>
+
+    <h3>Registered Cows</h3>
+    <div id="cow-list"></div>
+</div>
+
+<div class="feature-card">
+    <h3>Daily Milk Production</h3>
+
+    <label>Select Cow</label>
+    <select id="milk-cow"></select>
+
+    <label>Milk Produced (Litres)</label>
+    <input type="number" id="milk-quantity" min="0.1" step="0.1" placeholder="Enter litres">
+
+    <label>Date</label>
+    <input type="date" id="milk-date">
+
+    <button onclick="addMilkRecord()">Save Milk Record</button>
+
+    <h3>Total Milk Recorded</h3>
+    <p><span id="total-milk">0</span> Litres</p>
+
+    <div id="milk-list"></div>
+</div>
+<div class="feature-card">
+    <h3>Milk Sales & Dairy Income</h3>
+
+    <label>Date of Sale</label>
+    <input type="date" id="sale-date">
+
+    <label>Litres Sold</label>
+    <input type="number" id="milk-sold" min="0.1" step="0.1" placeholder="Enter litres sold">
+
+    <label>Price Per Litre (KSh)</label>
+    <input type="number" id="milk-price" min="0.01" step="0.01" placeholder="Enter price">
+
+    <button onclick="addMilkSale()">Record Milk Sale</button>
+
+    <h3>Milk Sales Records</h3>
+    <div id="milk-sales-list"></div>
+
+    <h3>Total Dairy Income</h3>
+    <h2>KSh <span id="dairy-income">0</span></h2>
+</div>
+
+
+
+
+
+
+
+
+    </main>
+
+    <footer>
+        <h2>LAMOI</h2>
+        <p>Smart Farming. Smarter Future.</p>
+        <p>Growing better farms through technology.</p>
+        <small>© 2026 LAMOI. All rights reserved.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
